@@ -1,0 +1,1 @@
+from ..fortune.fortune import get_fortune
